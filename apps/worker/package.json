@@ -1,0 +1,26 @@
+{
+  "name": "@agent-system/worker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@agent-system/agents": "workspace:*",
+    "@agent-system/memory": "workspace:*",
+    "@agent-system/shared": "workspace:*",
+    "@agent-system/tools": "workspace:*",
+    "@ai-sdk/openai": "^0.0.14",
+    "@ai-sdk/provider": "^0.0.6",
+    "ai": "^3.4.33",
+    "bullmq": "^5.34.8",
+    "dotenv": "^17.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0"
+  }
+}
