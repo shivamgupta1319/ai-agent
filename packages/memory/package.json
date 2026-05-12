@@ -1,0 +1,25 @@
+{
+  "name": "@agent-system/memory",
+  "version": "0.1.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@agent-system/ai": "workspace:*",
+    "@ai-sdk/openai": "^0.0.14",
+    "@ai-sdk/provider": "^0.0.6",
+    "@qdrant/js-client-rest": "^1.9.0",
+    "ai": "^3.4.33",
+    "ioredis": "^5.4.1",
+    "uuid": "^11.1.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

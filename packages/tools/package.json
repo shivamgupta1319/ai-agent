@@ -1,0 +1,22 @@
+{
+  "name": "@agent-system/tools",
+  "version": "0.1.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^0.0.14",
+    "@ai-sdk/provider": "^0.0.6",
+    "ai": "^3.4.33",
+    "node-pty": "^1.1.0",
+    "playwright-core": "^1.59.1",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

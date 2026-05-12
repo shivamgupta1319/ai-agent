@@ -1,0 +1,21 @@
+{
+  "name": "@agent-system/shared",
+  "version": "0.1.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^0.0.14",
+    "@ai-sdk/provider": "^0.0.6",
+    "ai": "^3.4.33",
+    "bullmq": "^5.34.8",
+    "ioredis": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
