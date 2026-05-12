@@ -1,0 +1,31 @@
+{
+  "name": "ai-agent-system",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:api": "pnpm --filter @agent-system/api dev",
+    "dev:worker": "pnpm --filter @agent-system/worker dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:all": "concurrently -n API,WRK,WEB -c \"blue,magenta,cyan\" \"pnpm dev:api\" \"pnpm dev:worker\" \"pnpm dev:web\"",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^25.6.0",
+    "@types/uuid": "^10.0.0",
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.4.2",
+    "prettier": "^3.0.0",
+    "tsx": "^4.21.0",
+    "turbo": "latest",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "dependencies": {
+    "zod": "^3.23.0"
+  }
+}
